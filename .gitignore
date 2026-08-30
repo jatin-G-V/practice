@@ -3,3 +3,9 @@ statistics/
 week2/EDA_Challenge/data/
 .csv/
 .venv/
+
+__pycache__/
+*.pyc
+
+data/
+*.csv
